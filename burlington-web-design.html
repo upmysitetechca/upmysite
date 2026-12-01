@@ -35,9 +35,13 @@
       --line: #e4e8ed;
     }
 
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
 
-    html { scroll-behavior: smooth; }
+    html {
+      scroll-behavior: smooth;
+    }
 
     body {
       margin: 0;
@@ -53,7 +57,11 @@
       text-underline-offset: 3px;
     }
 
-    a:hover { color: var(--red); }
+    a:hover {
+      color: var(--red);
+    }
+
+    /* HEADER AND NAVIGATION */
 
     .site-header {
       background: var(--navy);
@@ -61,13 +69,16 @@
       border-bottom: 4px solid var(--gold);
     }
 
-    .header-inner, main, .site-footer-inner {
+    .header-inner,
+    main,
+    .site-footer-inner {
       width: min(900px, calc(100% - 36px));
       margin: 0 auto;
     }
 
     .header-inner {
-      padding: 18px 0;
+      padding: 12px 0;
+      min-height: 60px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -75,21 +86,31 @@
     }
 
     .brand {
-      color: #fff;
+      display: inline-flex;
+      align-items: center;
       text-decoration: none;
-      font-weight: 800;
-      letter-spacing: 1.5px;
-      font-size: 1.2rem;
+      flex-shrink: 0;
     }
 
-    .brand span { color: var(--gold); }
+    .brand img {
+      display: block;
+      width: 160px;
+      height: auto;
+      max-height: 48px;
+      object-fit: contain;
+    }
 
     .header-note {
       color: #d9e1ea;
       font-size: .9rem;
+      text-align: right;
     }
 
-    main { padding: 38px 0 64px; }
+    /* MAIN CONTENT */
+
+    main {
+      padding: 38px 0 64px;
+    }
 
     article {
       background: var(--paper);
@@ -107,7 +128,9 @@
       font-size: .78rem;
     }
 
-    h1, h2, h3 {
+    h1,
+    h2,
+    h3 {
       color: var(--navy);
       line-height: 1.25;
     }
@@ -149,9 +172,15 @@
       border-radius: 8px;
     }
 
-    ul { padding-left: 1.35rem; }
+    ul {
+      padding-left: 1.35rem;
+    }
 
-    li { margin: 7px 0; }
+    li {
+      margin: 7px 0;
+    }
+
+    /* CALL TO ACTION */
 
     .cta {
       margin-top: 36px;
@@ -167,7 +196,9 @@
       margin: 0 0 10px;
     }
 
-    .cta p { color: #e5ebf2; }
+    .cta p {
+      color: #e5ebf2;
+    }
 
     .cta a {
       color: #ffe2a0;
@@ -179,7 +210,7 @@
       margin-top: 8px;
       padding: 11px 18px;
       background: var(--red);
-      color: #fff;
+      color: #fff !important;
       border-radius: 6px;
       text-decoration: none;
       font-weight: 700;
@@ -189,6 +220,8 @@
       background: #a91e23;
       color: #fff;
     }
+
+    /* FOOTER */
 
     .site-footer {
       background: #0b1928;
@@ -200,40 +233,80 @@
       font-size: .9rem;
     }
 
-    .site-footer a { color: #f2d58e; }
+    .site-footer a {
+      color: #f2d58e;
+    }
+
+    /* MOBILE RESPONSIVENESS */
 
     @media (max-width: 560px) {
       .header-inner {
-        align-items: flex-start;
-        flex-direction: column;
+        align-items: center;
+        flex-direction: row;
+        gap: 10px;
       }
 
-      main { padding-top: 20px; }
+      .brand img {
+        width: 125px;
+        max-height: 42px;
+      }
 
-      article { border-radius: 9px; }
+      .header-note {
+        font-size: .75rem;
+      }
+
+      main {
+        padding-top: 20px;
+      }
+
+      article {
+        border-radius: 9px;
+      }
     }
   </style>
 </head>
 
 <body>
 
+  <!-- HEADER WITH CLICKABLE UPMYSITE LOGO -->
+
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="https://upmysite.ca/" aria-label="UPMYSITE home">
-        UPMY<span>SITE</span>
+
+      <a class="brand"
+         href="https://www.upmysite.ca/"
+         aria-label="UPMYSITE Home">
+
+        <img
+          src="UpMySite Rising Arrow Logo.png"
+          alt="UPMYSITE - Website Design and Digital Marketing"
+        >
+
       </a>
-      <div class="header-note">Websites · Marketing · Growth</div>
+
+      <div class="header-note">
+        Websites · Marketing · Growth
+      </div>
+
     </div>
   </header>
+
+  <!-- MAIN ARTICLE -->
 
   <main>
     <article>
 
-      <div class="eyebrow">Website Design &amp; Development</div>
+      <div class="eyebrow">
+        Website Design &amp; Development
+      </div>
 
-      <h1>Burlington Web Design: How to Build a Professional Website That Grows Your Business</h1>
+      <h1>
+        Burlington Web Design: How to Build a Professional Website That Grows Your Business
+      </h1>
 
-      <p class="meta">A practical guide for Burlington, Ontario businesses</p>
+      <p class="meta">
+        A practical guide for Burlington, Ontario businesses
+      </p>
 
       <p class="intro">
         A professional website is one of the most important tools a business can use to build credibility, explain its services, and make it easier for customers to get in touch. For businesses in Burlington, a clear, mobile-friendly website can help create a strong first impression and support long-term growth.
@@ -262,31 +335,37 @@
       <h2>Six Important Features of Effective Burlington Web Design</h2>
 
       <h3>1. A Design That Reflects Your Business</h3>
+
       <p>
         Your website should communicate what makes your business distinct. Consistent colours, typography, images, and page layouts help create a recognizable brand experience. The design should also make important information easy to find.
       </p>
 
       <h3>2. Mobile-Friendly Development</h3>
+
       <p>
         People use a range of devices to browse the web. Responsive development helps pages adapt to different screen sizes, so visitors can read content, navigate menus, and use contact forms without unnecessary difficulty.
       </p>
 
       <h3>3. Clear Navigation and Useful Content</h3>
+
       <p>
         Organize your website around the questions customers are likely to ask. Use descriptive navigation labels, focused service pages, and straightforward explanations. Make contact information easy to locate.
       </p>
 
       <h3>4. Search-Friendly Foundations</h3>
+
       <p>
         Search engine optimization starts with useful content and a well-structured website. Relevant page titles, descriptive headings, readable URLs, internal links, image alternative text, and sound technical setup all contribute to a search-friendly foundation. These practices support discoverability but do not guarantee rankings.
       </p>
 
       <h3>5. Performance and Accessibility</h3>
+
       <p>
         Optimized images, efficient code, and reliable hosting can help pages load smoothly. Readable text, adequate colour contrast, descriptive link text, and labels for form fields also make a website easier for more people to use.
       </p>
 
       <h3>6. Clear Calls to Action</h3>
+
       <p>
         Help visitors understand what to do next. Depending on your business, useful actions might include calling, requesting a quote, booking a consultation, or sending a message. Keep forms concise and explain what happens after submission.
       </p>
@@ -330,10 +409,13 @@
       </p>
 
       <div class="callout">
+
         <strong>Learn more about Burlington web design services:</strong><br>
+
         <a href="https://www.upmysite.ca/services/web-design-web-development/">
           UPMYSITE – Website Design &amp; Web Development
         </a>
+
       </div>
 
       <h2>Final Thoughts</h2>
@@ -341,6 +423,8 @@
       <p>
         A useful business website combines clear messaging, thoughtful design, mobile-friendly development, and straightforward ways for customers to make contact. Taking time to plan these elements can help create a better experience for visitors and a stronger online foundation for your Burlington business.
       </p>
+
+      <!-- CALL TO ACTION -->
 
       <section class="cta" aria-label="Contact UPMYSITE">
 
@@ -350,20 +434,25 @@
           Explore UPMYSITE's website design and web development services and find out what may suit your project.
         </p>
 
-        <a class="button-link" href="https://www.upmysite.ca/services/web-design-web-development/">
+        <a class="button-link"
+           href="https://www.upmysite.ca/services/web-design-web-development/">
           Explore Website Design Services
         </a>
 
-        <p>Visit <a href="https://upmysite.ca/">upmysite.ca</a></p>
+        <p>
+          Visit <a href="https://upmysite.ca/">upmysite.ca</a>
+        </p>
 
       </section>
 
     </article>
   </main>
 
+  <!-- FOOTER -->
+
   <footer class="site-footer">
     <div class="site-footer-inner">
-      © <span id="year">2026</span> UPMYSITE · Websites · Marketing · Growth ·
+      © 2026 UPMYSITE · Websites · Marketing · Growth ·
       <a href="https://upmysite.ca/">upmysite.ca</a>
     </div>
   </footer>
